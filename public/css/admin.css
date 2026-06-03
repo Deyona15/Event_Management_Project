@@ -1,0 +1,129 @@
+    body{
+        background:#f4f6f9;
+    }
+
+    /* Sidebar */
+
+    /* Sidebar */
+
+    .sidebar{
+    height:100vh;
+    background:#2c3e50;
+    color:white;
+    padding-top:20px;
+    }
+
+    .sidebar a{
+    display:block;
+    color:white;
+    padding:10px;
+    text-decoration:none;
+    }
+
+    .sidebar a:hover{
+    background:#1abc9c;
+    }
+
+    /* Topbar */
+
+    .topbar{
+    background:#ecf0f1;
+    padding:15px;
+    margin-bottom:20px;
+    }
+
+    /* Dashboard boxes */
+
+    .dashboard-box{
+    background:white;
+    padding:20px;
+    border-radius:5px;
+    box-shadow:0px 2px 5px rgba(0,0,0,0.2);
+    margin-bottom:20px;
+    }
+    .page-title {
+    margin-bottom: 20px;
+}
+
+.user-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.user-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.user-info h4 {
+    margin-bottom: 10px;
+}
+
+.status {
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.pending { background: orange; color: white; }
+.approved { background: green; color: white; }
+.rejected { background: red; color: white; }
+
+.user-actions {
+    margin-top: 15px;
+}
+
+.btn {
+    padding: 6px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-right: 5px;
+}
+
+.approve {
+    background: green;
+    color: white;
+}
+
+.reject {
+    background: red;
+    color: white;
+}
+
+.no-action {
+    color: gray;
+}
+
+/* Modal */
+
+.reject-box {
+    background: #ffe6e6;
+    border-left: 5px solid red;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 6px;
+}
+.modal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    margin: 10% auto;
+    width: 300px;
+    border-radius: 10px;
+}
+
+
+textarea {
+    width: 100%;
+    margin-bottom: 10px;
+}
